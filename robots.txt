@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/yuzu-60fps-settings-guide-koim/sitemap.xml
